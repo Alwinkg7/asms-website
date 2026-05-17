@@ -19,12 +19,12 @@ const CATS = [
 ];
 
 const FEATURED = [
-  { i: Zap, n: "Electrician", c: "from-amber-500/80 to-yellow-700/80", w: 247, img: "https://images.unsplash.com/photo-1621905251189-08b45d6a269e?q=80&w=500&auto=format&fit=crop" },
-  { i: Droplets, n: "Plumber", c: "from-blue-500/80 to-cyan-700/80", w: 189, img: "https://images.unsplash.com/photo-1585704032915-c3400ca199e7?q=80&w=500&auto=format&fit=crop" },
-  { i: Hammer, n: "Carpenter", c: "from-orange-500/80 to-red-700/80", w: 156, img: "https://images.unsplash.com/photo-1533090161767-e6ffed986c88?q=80&w=500&auto=format&fit=crop" },
-  { i: Wind, n: "AC Repair", c: "from-sky-500/80 to-indigo-700/80", w: 203, img: "https://images.unsplash.com/photo-1621905252507-b35492cc74b4?q=80&w=500&auto=format&fit=crop" },
-  { i: Sparkles, n: "Cleaning", c: "from-emerald-500/80 to-teal-700/80", w: 312, img: "https://images.unsplash.com/photo-1581578731548-c64695cc6952?q=80&w=500&auto=format&fit=crop" },
-  { i: Paintbrush, n: "Painter", c: "from-pink-500/80 to-rose-700/80", w: 134, img: "https://images.unsplash.com/photo-1562259949-e8e7689d7828?q=80&w=500&auto=format&fit=crop" },
+  { i: Zap, n: "Electrician", c: "from-gray-200/80 to-yellow-200/80", w: 247, img: "https://images.unsplash.com/photo-1621905251189-08b45d6a269e?q=80&w=500&auto=format&fit=crop" },
+  { i: Droplets, n: "Plumber", c: "from-gray-200/80 to-cyan-200/80", w: 189, img: "https://images.unsplash.com/photo-1585704032915-c3400ca199e7?q=80&w=500&auto=format&fit=crop" },
+  { i: Hammer, n: "Carpenter", c: "from-gray-200/80 to-red-200/80", w: 156, img: "https://images.unsplash.com/photo-1533090161767-e6ffed986c88?q=80&w=500&auto=format&fit=crop" },
+  { i: Wind, n: "AC Repair", c: "from-gray-200/80 to-indigo-200/80", w: 203, img: "https://images.unsplash.com/photo-1621905252507-b35492cc74b4?q=80&w=500&auto=format&fit=crop" },
+  { i: Sparkles, n: "Cleaning", c: "from-gray-200/80 to-teal-200/80", w: 312, img: "https://images.unsplash.com/photo-1581578731548-c64695cc6952?q=80&w=500&auto=format&fit=crop" },
+  { i: Paintbrush, n: "Painter", c: "from-gray-200/80 to-rose-200/80", w: 134, img: "https://images.unsplash.com/photo-1562259949-e8e7689d7828?q=80&w=500&auto=format&fit=crop" },
 ];
 
 export function CategoriesSection() {
@@ -73,8 +73,7 @@ export function CategoriesSection() {
             <div className="absolute inset-0 z-0">
               <img src={f.img} alt={f.n} className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" />
             </div>
-            <div className={`absolute inset-0 z-0 bg-gradient-to-br ${f.c} opacity-40 group-hover:opacity-60 transition-opacity duration-500`} />
-            <div className="absolute inset-0 z-0 bg-bg/80 group-hover:bg-bg/60 transition-colors duration-500" />
+            <div className="absolute inset-0 z-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent" />
             <div className="relative z-10 flex flex-col h-full">
               <div className="w-16 h-16 rounded-2xl bg-bg/80 backdrop-blur border border-border flex items-center justify-center mb-auto group-hover:scale-110 transition shadow-lg">
                 <f.i className="w-7 h-7 text-accent" />

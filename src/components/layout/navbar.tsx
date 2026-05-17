@@ -19,11 +19,8 @@ export function Navbar() {
   return (
     <header className={`fixed top-0 inset-x-0 z-50 transition-all duration-300 ${scrolled ? "surface-blur border-b border-border" : "bg-transparent"}`}>
       <div className="max-w-7xl mx-auto px-6 h-16 flex items-center justify-between">
-        <a href="#" className="flex items-center gap-2 font-display font-bold text-xl">
-          <span className="w-8 h-8 rounded-lg bg-gradient-to-br from-[#6C63FF] to-[#00F5A0] flex items-center justify-center">
-            <Wrench className="w-4 h-4 text-bg" />
-          </span>
-          <span className="gradient-text">HireUs</span>
+        <a href="#" className="flex items-center">
+          <img src="./header.png" alt="Logo" width={80} height={80} />
         </a>
         <nav className="hidden lg:flex items-center gap-8">
           {links.map((l) => (

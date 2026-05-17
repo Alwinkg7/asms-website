@@ -41,8 +41,8 @@ export function CustomCursor() {
 
   return (
     <>
-      <div ref={ringRef} className="hidden md:block pointer-events-none fixed top-0 left-0 z-[9999] -translate-x-1/2 -translate-y-1/2 w-10 h-10 rounded-full border border-[#6C63FF] mix-blend-difference" />
-      <div ref={dotRef} className="hidden md:block pointer-events-none fixed top-0 left-0 z-[9999] -translate-x-1/2 -translate-y-1/2 w-2 h-2 rounded-full bg-[#00F5A0]" />
+      <div ref={ringRef} className="hidden md:block pointer-events-none fixed top-0 left-0 z-[9999] -translate-x-1/2 -translate-y-1/2 w-10 h-10 rounded-full border border-blue-500" />
+      <div ref={dotRef} className="hidden md:block pointer-events-none fixed top-0 left-0 z-[9999] -translate-x-1/2 -translate-y-1/2 w-2 h-2 rounded-full bg-accent" />
     </>
   );
 }
