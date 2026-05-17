@@ -6,6 +6,7 @@ import { AnimatedCounter } from "@/components/ui/AnimatedCounter";
 
 export function HeroSection() {
   const headlineRef = useRef<HTMLHeadingElement>(null);
+  const sectionRef = useRef<HTMLElement>(null);
 
   useEffect(() => {
     const ctx = gsap.context(() => {
@@ -13,15 +14,15 @@ export function HeroSection() {
       tl.from(".hero-badge", { opacity: 0, scale: 0.8, duration: 0.5 })
         .from(".hero-word", { y: 80, opacity: 0, duration: 0.8, stagger: 0.08, ease: "power3.out" }, "+=0.1")
         .from(".hero-sub", { opacity: 0, y: 20, duration: 0.6 }, "-=0.3")
-        .from(".hero-cta", { opacity: 0, y: 20, duration: 0.5, stagger: 0.1 }, "-=0.2")
+        .fromTo(".hero-cta", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.5, stagger: 0.1 }, "-=0.2")
         .from(".hero-trust", { opacity: 0, y: 10, duration: 0.4, stagger: 0.06 }, "-=0.2")
         .from(".hero-phone", { opacity: 0, x: 80, duration: 0.9, ease: "power3.out" }, "-=0.8");
-    });
+    }, sectionRef);
     return () => ctx.revert();
   }, []);
 
   return (
-    <section className="relative min-h-screen pt-32 pb-12 overflow-hidden bg-bg">
+    <section ref={sectionRef} className="relative min-h-screen pt-32 pb-12 overflow-hidden bg-bg">
       {/* Background decorations matching the image */}
       <div className="absolute top-0 right-0 w-[800px] h-[800px] bg-primary/5 rounded-full blur-3xl -translate-y-1/4 translate-x-1/4 pointer-events-none" />
       <div className="absolute top-1/2 right-1/4 w-[600px] h-[600px] bg-blue-100/50 rounded-full blur-3xl -translate-y-1/2 translate-x-1/4 pointer-events-none" />
@@ -46,7 +47,7 @@ export function HeroSection() {
             <button className="hero-cta group inline-flex items-center gap-2 px-8 py-4 rounded-xl bg-primary text-white font-semibold hover:bg-primary/90 transition shadow-lg shadow-primary/20">
               Book Now <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition" />
             </button>
-            <button className="hero-cta inline-flex items-center gap-2 px-8 py-4 rounded-xl border border-border text-text-1 font-semibold hover:bg-surface-2 transition">
+            <button className="hero-cta inline-flex items-center gap-2 px-8 py-4 rounded-xl border border-border text-text-1 font-semibold hover:bg-surface-2 transition cursor-pointer" onClick={(e) => { e.preventDefault(); document.querySelector("#categories")?.scrollIntoView({ behavior: "smooth" }); }} >
               Explore Services <span className="grid grid-cols-2 gap-0.5 ml-1"><span className="w-1.5 h-1.5 bg-current rounded-sm"></span><span className="w-1.5 h-1.5 bg-current rounded-sm"></span><span className="w-1.5 h-1.5 bg-current rounded-sm"></span><span className="w-1.5 h-1.5 bg-current rounded-sm"></span></span>
             </button>
           </div>

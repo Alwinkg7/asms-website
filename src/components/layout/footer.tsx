@@ -14,10 +14,10 @@ export function Footer() {
         <div>
           <h4 className="text-sm font-semibold mb-3">Quick Links</h4>
           <ul className="space-y-2 text-sm text-text-2">
-            <li><a href="#how">How it works</a></li>
-            <li><a href="#categories">Services</a></li>
-            <li><a href="#pricing">Pricing</a></li>
-            <li><a href="#">About</a></li>
+            <li><a href="#how" onClick={(e) => { e.preventDefault(); document.querySelector("#how")?.scrollIntoView({ behavior: "smooth" }); }} className="hover:text-primary transition-colors">How it works</a></li>
+            <li><a href="#categories" onClick={(e) => { e.preventDefault(); document.querySelector("#categories")?.scrollIntoView({ behavior: "smooth" }); }} className="hover:text-primary transition-colors">Services</a></li>
+            <li><a href="#pricing" onClick={(e) => { e.preventDefault(); document.querySelector("#pricing")?.scrollIntoView({ behavior: "smooth" }); }} className="hover:text-primary transition-colors">Pricing</a></li>
+            <li><a href="#" className="hover:text-primary transition-colors">About</a></li>
           </ul>
         </div>
         <div>
