@@ -38,8 +38,8 @@ export function Navbar() {
           ))}
         </nav>
         <div className="hidden lg:flex items-center gap-3">
-          <button className="px-4 py-2 text-sm rounded-full border border-border hover:bg-surface transition">Sign in</button>
-          <button className="px-4 py-2 text-sm rounded-full bg-accent text-bg font-semibold hover:scale-105 transition glow-accent">Get Started</button>
+          <a href="https://hireusapp-fxbdc8e2eubqfabn.southindia-01.azurewebsites.net/login" className="px-4 py-2 text-sm rounded-full border border-border hover:bg-surface transition">Sign in</a>
+          <a href="https://hireusapp-fxbdc8e2eubqfabn.southindia-01.azurewebsites.net/register" className="px-4 py-2 text-sm rounded-full bg-accent text-bg font-semibold hover:scale-105 transition glow-accent">Get Started</a>
         </div>
         <button className="lg:hidden p-2" onClick={() => setOpen(!open)}>
           {open ? <X /> : <Menu />}
@@ -50,8 +50,8 @@ export function Navbar() {
           {links.map((l) => (
             <a key={l.href} href={l.href} onClick={() => setOpen(false)} className="text-text-2 hover:text-text-1">{l.label}</a>
           ))}
-          <button className="px-4 py-2 text-sm rounded-full border border-border">Sign in</button>
-          <button className="px-4 py-2 text-sm rounded-full bg-accent text-bg font-semibold">Get Started</button>
+          <a href="https://hireusapp-fxbdc8e2eubqfabn.southindia-01.azurewebsites.net/login" onClick={() => setOpen(false)} className="px-4 py-2 text-sm text-center rounded-full border border-border">Sign in</a>
+          <a href="https://hireusapp-fxbdc8e2eubqfabn.southindia-01.azurewebsites.net/register" onClick={() => setOpen(false)} className="px-4 py-2 text-sm text-center rounded-full bg-accent text-bg font-semibold">Get Started</a>
         </div>
       )}
     </header>
